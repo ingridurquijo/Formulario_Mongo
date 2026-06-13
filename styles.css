@@ -1,0 +1,30 @@
+/* ESTILO EXTERNO */
+body {
+  background: #f5f5f5; /* COLOR FONDO WEB */
+  font-family: Arial; /* FAMILIA FUENTES PARA EL TEXTO EN GENERAL */
+}
+
+form {
+  width: 350px; /* ANCHO DEL FORMULARIO */
+  margin: auto; /* CENTRA EL FORMULARIO HORIZONTAL AUTOMATICAMENTE  */
+  margin-top: 50px; /* ESPACIO QUE SE DA EN LA PARTE SUPERIOR */
+  background: rgb(30, 161, 201); /* COLOR FORMULARIO*/
+  padding: 25px; /* ESPACIO ALREDEDOR HACIA EL BORDE*/
+  border-radius: 10px; /* BORDE REDONDEADO*/
+}
+
+input {
+  width: 95%; /* OCUPA EL ANCHO DISPONIBLE*/
+  padding: 10px; /* ESPACIO INTERNO */
+  margin-top: 10px; /* ESPACIO QUE SE DA EN LA PARTE SUPERIOR */
+}
+
+button {
+  width: 100%; /* OCUPA EL ANCHO*/
+  padding: 12px; /* ESPACIO INTERNO */
+  margin-top: 15px; /* ESPACIO EN LA PARTE SUPERIOR */
+  background: #0f62fe; /* COLOR DEL BOTON */
+  color: white; /* COLOR DEL TEXTO */
+  border: none; /* QUITA EL BORDE */
+  cursor: pointer; /* CAMBIA EL TIPO DE CURSOR AL PASAR POR ENCIMA */
+}
